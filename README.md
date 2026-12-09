@@ -109,11 +109,11 @@ Projeto de jogos e desafios de raciocínio com foco em interação, competição
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=paulorogeriopb&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulorogeriopb&layout=compact&theme=github_dark&hide_border=true"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=github-dark-blue&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=paulorogeriopb&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 

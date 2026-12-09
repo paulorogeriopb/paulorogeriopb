@@ -5,7 +5,6 @@ Desenvolvedor Full Stack com mais de 11 anos de experiência na criação de apl
 
 Meu foco é transformar ideias em soluções tecnológicas escaláveis, combinando engenharia de software, arquitetura SaaS, integrações, automações e tecnologias modernas.
 
-<img src="./assets/banner-github.png" width="100%" alt="Paulo Rogério - Full Stack Developer"/>
 
 ---
 
@@ -122,7 +121,7 @@ Projeto de jogos e desafios de raciocínio com foco em interação, competição
 
 📧 [paulorogeriojp@gmail.com](mailto:paulorogeriojp@gmail.com)
 
-💻 [GitHub](https://github.com/SEU_USUARIO)
+💻 [GitHub](https://github.com/paulorogeriopb)
 
 ---
 

@@ -37,7 +37,14 @@ Gosto de participar de todo o ciclo de vida do software: entender o problema, de
 ### Imoviz
 **Plataforma SaaS e CRM para o mercado imobiliário.**
 
-Gestão de imóveis, contatos e oportunidades; funil comercial e Lead Scoring; distribuição de leads; aplicativo para corretores; integrações com portais; arquitetura multi-tenant e PWA.
+Uma solução integrada para gestão imobiliária, relacionamento com clientes e produtividade dos corretores.
+
+- Gestão de imóveis, contatos e oportunidades comerciais.
+- Funil de vendas, Lead Scoring e distribuição inteligente de leads.
+- **Aplicativo mobile para corretores**, com notificações e gestão dos leads.
+- **Extensão para Google Chrome integrada ao WhatsApp**, conectando o atendimento e as conversas ao fluxo de trabalho do CRM.
+- Integrações com portais imobiliários.
+- Arquitetura multi-tenant, PWA e automações.
 
 **Stack:** Laravel, PHP, MySQL, Redis, Docker e React Native.  
 🌐 [imoviz.com.br](https://imoviz.com.br) · Repositório privado.
